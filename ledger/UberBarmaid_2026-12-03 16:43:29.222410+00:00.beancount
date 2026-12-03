@@ -24,3 +24,13 @@
   Liabilities:Bar:Members:On8wr   2.50 EUR
   Income:Bar                     -2.50 EUR
 
+2026-12-03 txn "On8wr bought 2 items for €2.50"
+  type: "purchase"
+  timestamp: "2026-12-03 20:06:55.326864"
+  Assets:Inventory:Bar              -1 SODA
+  Liabilities:Bar:Members:On8wr      1 SODA
+  Assets:Inventory:Bar              -1 SNACK
+  Liabilities:Bar:Members:On8wr      1 SNACK
+  Liabilities:Bar:Members:On8wr   2.50 EUR
+  Income:Bar                     -2.50 EUR
+
