@@ -46,3 +46,11 @@
   Liabilities:Bar:Members:On8wr  -0.25 EUR
   Assets:Cash:Bar                 0.25 EUR
 
+2026-12-05 txn "Thijs bought 1 items for €3.00"
+  type: "purchase"
+  timestamp: "2026-12-05 16:24:24.998164"
+  Assets:Inventory:Bar              -1 CM
+  Liabilities:Bar:Members:Thijs      1 CM
+  Liabilities:Bar:Members:Thijs   3.00 EUR
+  Income:Bar                     -3.00 EUR
+
