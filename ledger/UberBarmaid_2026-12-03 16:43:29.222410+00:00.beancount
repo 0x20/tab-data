@@ -160,3 +160,11 @@
   Liabilities:Bar:Members:Anthonyvdg   1.50 EUR
   Income:Bar                          -1.50 EUR
 
+2026-12-10 txn "Yvan bought 3 items for €4.50"
+  type: "purchase"
+  timestamp: "2026-12-10 20:34:14.565774"
+  Assets:Inventory:Bar             -3 SODA
+  Liabilities:Bar:Members:Yvan      3 SODA
+  Liabilities:Bar:Members:Yvan   4.50 EUR
+  Income:Bar                    -4.50 EUR
+
