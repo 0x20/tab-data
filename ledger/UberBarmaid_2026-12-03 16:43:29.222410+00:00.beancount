@@ -218,3 +218,9 @@
   Liabilities:Bar:Members:Koen   1.00 EUR
   Income:Bar                    -1.00 EUR
 
+2026-12-10 txn "Koen deposited €2.50"
+  type: "deposit"
+  timestamp: "2026-12-10 22:39:13.955397"
+  Liabilities:Bar:Members:Koen  -2.50 EUR
+  Assets:Cash:Bar                2.50 EUR
+
