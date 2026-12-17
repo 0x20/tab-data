@@ -48,3 +48,11 @@
   Liabilities:Bar:Members:Yvan   3.50 EUR
   Income:Bar                    -3.50 EUR
 
+2026-12-17 txn "DJefke bought 1 items for €1.00"
+  type: "purchase"
+  timestamp: "2026-12-17 14:38:29.497277"
+  Assets:Inventory:Bar               -1 SNACK
+  Liabilities:Bar:Members:DJefke      1 SNACK
+  Liabilities:Bar:Members:DJefke   1.00 EUR
+  Income:Bar                      -1.00 EUR
+
