@@ -188,3 +188,11 @@
   Liabilities:Bar:Members:Mateo   1.00 EUR
   Income:Bar                     -1.00 EUR
 
+2026-12-17 txn "Ma(many)theo bought 1 items for €1.50"
+  type: "purchase"
+  timestamp: "2026-12-17 23:53:17.251390"
+  Assets:Inventory:Bar              -1 CHIP
+  Liabilities:Bar:Members:Mateo      1 CHIP
+  Liabilities:Bar:Members:Mateo   1.50 EUR
+  Income:Bar                     -1.50 EUR
+
