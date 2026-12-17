@@ -88,3 +88,9 @@
   Liabilities:Bar:Members:Anthonyvdg   1.50 EUR
   Income:Bar                          -1.50 EUR
 
+2026-12-17 txn "Anthonyvdg deposited €30.00"
+  type: "deposit"
+  timestamp: "2026-12-17 18:06:14.000586"
+  Liabilities:Bar:Members:Anthonyvdg  -30.00 EUR
+  Assets:Cash:Bar                      30.00 EUR
+
