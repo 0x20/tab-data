@@ -120,3 +120,13 @@
   Liabilities:Bar:Members:DJefke   1.50 EUR
   Income:Bar                      -1.50 EUR
 
+2026-12-17 txn "Fearless bought 2 items for €3.00"
+  type: "purchase"
+  timestamp: "2026-12-17 19:54:57.079952"
+  Assets:Inventory:Bar                 -1 BEER
+  Liabilities:Bar:Members:Fearless      1 BEER
+  Assets:Inventory:Bar                 -1 SODA
+  Liabilities:Bar:Members:Fearless      1 SODA
+  Liabilities:Bar:Members:Fearless   3.00 EUR
+  Income:Bar                        -3.00 EUR
+
