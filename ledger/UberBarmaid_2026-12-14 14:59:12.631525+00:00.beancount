@@ -130,3 +130,13 @@
   Liabilities:Bar:Members:Fearless   3.00 EUR
   Income:Bar                        -3.00 EUR
 
+2026-12-17 txn "Gust bought 2 items for €4.00"
+  type: "purchase"
+  timestamp: "2026-12-17 20:02:38.491233"
+  Assets:Inventory:Bar             -1 CM
+  Liabilities:Bar:Members:Gust      1 CM
+  Assets:Inventory:Bar             -1 SNACK
+  Liabilities:Bar:Members:Gust      1 SNACK
+  Liabilities:Bar:Members:Gust   4.00 EUR
+  Income:Bar                    -4.00 EUR
+
