@@ -308,3 +308,9 @@
   Liabilities:Bar:Members:DJefke   1.00 EUR
   Income:Bar                      -1.00 EUR
 
+2026-12-23 txn "--CASH-- gave DJefke a gift of €113.58"
+  type: "transfer"
+  timestamp: "2026-12-23 20:12:59.330681"
+  Assets:Cash:Bar                  113.58 EUR
+  Liabilities:Bar:Members:DJefke  -113.58 EUR
+
