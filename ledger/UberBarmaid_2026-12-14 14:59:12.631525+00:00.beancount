@@ -260,3 +260,13 @@
   Liabilities:Bar:Members:Anthonyvdg   1.50 EUR
   Income:Bar                          -1.50 EUR
 
+2026-12-23 txn "Anthonyvdg bought 2 items for €2.50"
+  type: "purchase"
+  timestamp: "2026-12-23 19:23:27.693720"
+  Assets:Inventory:Bar                   -1 SNACK
+  Liabilities:Bar:Members:Anthonyvdg      1 SNACK
+  Assets:Inventory:Bar                   -1 SODA
+  Liabilities:Bar:Members:Anthonyvdg      1 SODA
+  Liabilities:Bar:Members:Anthonyvdg   2.50 EUR
+  Income:Bar                          -2.50 EUR
+
