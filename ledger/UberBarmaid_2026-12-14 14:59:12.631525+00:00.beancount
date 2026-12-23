@@ -344,3 +344,13 @@
   Liabilities:Bar:Members:Joris   2.50 EUR
   Income:Bar                     -2.50 EUR
 
+2026-12-23 txn "Johan bought 4 items for €5.00"
+  type: "purchase"
+  timestamp: "2026-12-23 21:03:12.699948"
+  Assets:Inventory:Bar              -2 SNACK
+  Liabilities:Bar:Members:Johan      2 SNACK
+  Assets:Inventory:Bar              -2 SODA
+  Liabilities:Bar:Members:Johan      2 SODA
+  Liabilities:Bar:Members:Johan   5.00 EUR
+  Income:Bar                     -5.00 EUR
+
