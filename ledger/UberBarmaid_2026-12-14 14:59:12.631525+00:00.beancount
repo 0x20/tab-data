@@ -278,3 +278,11 @@
   Liabilities:Bar:Members:Thomas   1.50 EUR
   Income:Bar                      -1.50 EUR
 
+2026-12-23 txn "Joris bought 1 items for €2.50"
+  type: "purchase"
+  timestamp: "2026-12-23 19:37:46.019862"
+  Assets:Inventory:Bar              -1 DUVEL
+  Liabilities:Bar:Members:Joris      1 DUVEL
+  Liabilities:Bar:Members:Joris   2.50 EUR
+  Income:Bar                     -2.50 EUR
+
