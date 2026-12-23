@@ -314,3 +314,13 @@
   Assets:Cash:Bar                  113.58 EUR
   Liabilities:Bar:Members:DJefke  -113.58 EUR
 
+2026-12-23 txn "Thomas bought 2 items for €3.00"
+  type: "purchase"
+  timestamp: "2026-12-23 20:19:12.154536"
+  Assets:Inventory:Bar               -1 CHIP
+  Liabilities:Bar:Members:Thomas      1 CHIP
+  Assets:Inventory:Bar               -1 SODA
+  Liabilities:Bar:Members:Thomas      1 SODA
+  Liabilities:Bar:Members:Thomas   3.00 EUR
+  Income:Bar                      -3.00 EUR
+
