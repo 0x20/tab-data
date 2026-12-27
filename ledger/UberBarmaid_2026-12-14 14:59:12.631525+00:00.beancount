@@ -384,3 +384,13 @@
   Liabilities:Bar:Members:Numi  -10.00 EUR
   Assets:Cash:Bar                10.00 EUR
 
+2026-12-27 txn "Numi bought 3 items for €4.00"
+  type: "purchase"
+  timestamp: "2026-12-27 17:46:01.773708"
+  Assets:Inventory:Bar             -2 SODA
+  Liabilities:Bar:Members:Numi      2 SODA
+  Assets:Inventory:Bar             -1 SNACK
+  Liabilities:Bar:Members:Numi      1 SNACK
+  Liabilities:Bar:Members:Numi   4.00 EUR
+  Income:Bar                    -4.00 EUR
+
