@@ -414,3 +414,9 @@
   Liabilities:Bar:Members:Numi   7.50 EUR
   Income:Bar                    -7.50 EUR
 
+2026-12-27 txn "Ma(many)theo deposited €10.00"
+  type: "deposit"
+  timestamp: "2026-12-27 20:32:13.948662"
+  Liabilities:Bar:Members:Mateo  -10.00 EUR
+  Assets:Cash:Bar                 10.00 EUR
+
