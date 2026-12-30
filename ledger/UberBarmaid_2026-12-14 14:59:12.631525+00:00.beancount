@@ -528,3 +528,11 @@
   Liabilities:Bar:Members:Fearless   3.00 EUR
   Income:Bar                        -3.00 EUR
 
+2026-12-30 txn "Fearless bought 1 items for €1.50"
+  type: "purchase"
+  timestamp: "2026-12-30 18:26:00.020143"
+  Assets:Inventory:Bar                 -1 SODA
+  Liabilities:Bar:Members:Fearless      1 SODA
+  Liabilities:Bar:Members:Fearless   1.50 EUR
+  Income:Bar                        -1.50 EUR
+
