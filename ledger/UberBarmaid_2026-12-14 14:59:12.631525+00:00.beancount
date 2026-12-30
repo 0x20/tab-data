@@ -618,3 +618,11 @@
   Liabilities:Bar:Members:Thomas   4.00 EUR
   Income:Bar                      -4.00 EUR
 
+2026-12-30 txn "Thijs bought 1 items for €1.50"
+  type: "purchase"
+  timestamp: "2026-12-30 20:54:49.764739"
+  Assets:Inventory:Bar              -1 SODA
+  Liabilities:Bar:Members:Thijs      1 SODA
+  Liabilities:Bar:Members:Thijs   1.50 EUR
+  Income:Bar                     -1.50 EUR
+
